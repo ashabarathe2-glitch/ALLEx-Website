@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://ashabarathe2-glitch.github.io/ALLEx-Website/sitemap.xml
