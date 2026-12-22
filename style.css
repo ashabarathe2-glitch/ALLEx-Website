@@ -204,3 +204,31 @@ html {
 body {
   font-family: Arial, Helvetica, sans-serif;
 }
+
+/* ALLEx Help Center */
+.help-center {
+  width: 100%;
+  text-align: center;
+  padding: 20px 0 5px;
+  border-top: 1px solid #292b3b;
+  color: #85899e;
+}
+.help-center h3 {
+  color: #c5c9dc;
+  font-size: 15px;
+  font-weight: 500;
+  margin-bottom: 8px;
+}
+.help-center p {
+  margin: 7px 0;
+}
+.help-center a {
+  display: inline-block;
+  color: #85899e;
+  text-decoration: none;
+  margin: 5px 10px;
+  overflow-wrap: anywhere;
+}
+.help-center a:hover {
+  color: #8b9cff;
+}
