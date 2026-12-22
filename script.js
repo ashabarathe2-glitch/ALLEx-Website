@@ -30,3 +30,12 @@ revealItems.forEach(item => {
 });
 
 console.log("ALLEx Premium Website Loaded");
+
+const downloadBtn = document.getElementById("downloadBtn");
+
+if (downloadBtn) {
+  downloadBtn.addEventListener("click", function (event) {
+    event.preventDefault();
+    alert("ALLEx APK is coming soon! Please check back later.");
+  });
+}
